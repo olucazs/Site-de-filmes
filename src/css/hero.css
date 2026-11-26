@@ -1,0 +1,128 @@
+body{
+    background-color: rgb(34, 34, 34);
+}
+
+:root {
+  --fonte-titulo: 'Bebas Neue', sans-serif;
+  --fonte-texto: 'Inter', sans-serif;
+
+  --cor-fundo: #090B0C;
+  --cor-superficie: #151919;
+  --cor-destaque: #D5FD71;
+  --cor-texto-suave: #A4AAA8;
+  --cor-texto: #F5F6F1;
+}
+
+#hero{
+    width: 100%;
+    height: 800px;
+    background-image: url(../images/kungfupandahero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.vidro {
+    background-color: rgba(21, 25, 25, 0.6);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(245, 246, 241, 0.1);
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--fonte-texto);
+    padding: 170px 15px 0px 30px;
+}
+
+#p1{
+    color: #D5FD71;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+#hero > .vidro > h1{
+    color: white;
+    font-family: var(--fonte-titulo);
+    font-size: 70px;
+}
+
+#descricao{
+    color: var(--cor-texto);
+    margin: 30px 0px;
+}
+
+#tipo-de-filme{
+    color: var(--cor-texto-suave);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero-buttons{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.hero-buttons > button{
+    border: none;
+    border-radius: 12px;
+    padding: 15px 0px;
+    margin-right: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 10px;
+    width: 140px;
+}
+
+.hero-buttons > button:first-child{
+    background-color: #D5FD71;
+    color: black;
+}
+
+.hero-buttons > button:last-child{
+    background-color: var(--cor-superficie);
+    color: var(--cor-texto);
+}
+
+@media screen and (max-width: 1000px) {
+
+    #hero{
+        height: 600px;
+        background-position: center;
+    }
+
+    #p1{
+        font-size: 12px;
+    }
+
+    .vidro{
+        padding: 100px 15px 0px 30px;
+        width: 40%;
+    }
+    
+    #hero > .vidro > h1{
+        font-size: 30px;
+    }
+
+    #descricao{
+        font-size: 12px;
+    }
+
+    .hero-buttons > button{
+        width: 120px;
+        padding: 10px 0px;
+        border-radius: 3px;
+        font-weight: lighter;
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .vidro{
+        background-color: none;
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+        width: 100%;
+        padding-top: 350px;
+    }
+}

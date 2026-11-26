@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/css/header.css">
+    <link rel="stylesheet" href="./src/css/hero.css">
+    <link rel="stylesheet" href="./src/css/filmes.css">
+    <title>Cena</title>
+</head>
+<body>
+    <header>
+        <div class="left">
+            <h1 id="logo">CENA</h1>
+            <nav>
+                <a href="#descobrir">Descobrir</a>
+                <a href="#filmes">Filmes</a>
+                <a href="#series">Séries</a>
+                <a href="#minha-lista">Minha Lista</a>
+            </nav>
+        </div>
+
+        <div class="right">
+            <input type="text" placeholder="Buscar filmes, séries..." id="campo-pesquisa">
+            <button id="login">Login</button>
+        </div>
+    </header>
+
+    <div id="overlay"></div>
+
+    <div id="tela-login">
+        <form>
+            <button type="button" class="btn-fechar" aria-label="Fechar login">X</button>
+
+            <label for="email">E-mail: </label>
+            <input type="email" id="email" placeholder="E-mail...">
+
+            <label for="senha">Senha: </label>
+            <input type="password" id="senha" placeholder="Senha...">
+
+            <button type="button" class="btn-entrar">Login</button>
+
+            <p>Ainda não tem uma conta? <a href="#">Criar conta</a></p>
+        </form>
+    </div>
+
+    <section id="hero">
+        <div class="vidro">
+            <p id="p1">Escolha da semana</p>
+            <h1>Kung Fu Panda 3</h1>
+            <p id="tipo-de-filme">
+                <span id="nota">Nota 8,7 - </span>
+                <span>2016 - </span>
+                <span>1h 35min - </span>
+                <span>Animação/Ação</span>
+            </p>
+
+            <p id="descricao">
+                Após reencontrar o pai, Po precisa treinar os moradores de um vilarejo repleto de pandas atrapalhados e ajudá-los a derrotar um perigoso e malvado vilão.
+            </p>
+
+            <div class="hero-buttons">
+                <button type="button">Assistir</button>
+                <button type="button">Minha lista +</button>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="filmes">
+            <div class="secao-topo">
+                <div>
+                    <span class="eyebrow">O que está dando o que falar</span>
+                    <h2 id="titulo-lista">Em alta nesta semana</h2>
+                </div>
+                <button class="ver-todos" id="ver-todos" type="button">Ver todos os filmes ↗</button>
+            </div>
+
+            <div class="carrossel">
+                <button class="seta esq" type="button" aria-label="Filmes anteriores">&#8249;</button>
+                <div class="trilho" id="trilho"></div>
+                <button class="seta dir" type="button" aria-label="Próximos filmes">&#8250;</button>
+            </div>
+        </section>
+
+        <section class="curadoria">
+            <span class="eyebrow">Curadoria CENA</span>
+            <h2>Menos scroll.<br>Mais cinema.</h2>
+            <p>Uma seleção feita por quem ama boas histórias. Encontre um filme que vale o seu tempo.</p>
+            <a class="link-seta" href="#categorias">Conhecer a seleção →</a>
+        </section>
+
+        <section class="secao-filmes" id="series">
+            <div class="secao-topo">
+                <div>
+                <span class="eyebrow">OS FAVORITOS DO PÚBLICO</span>
+                <h2>Aclamados pela crítica</h2>
+                </div>
+                <button class="ver-todos">Ver todos os filmes ↗</button>
+            </div>
+            <div class="carrossel">
+                <button class="seta esq" aria-label="Anterior">‹</button>
+                <div class="trilho" id="trilho-aclamados"></div>
+                <button class="seta dir" aria-label="Próximo">›</button>
+            </div>
+            </section>
+
+            <section class="secao-filmes" id="descobrir">
+            <div class="secao-topo">
+                <div>
+                <span class="eyebrow">DIRETO DAS TELONAS</span>
+                <h2>Em cartaz nos cinemas</h2>
+                </div>
+                <button class="ver-todos">Ver todos os filmes ↗</button>
+            </div>
+            <div class="carrossel">
+                <button class="seta esq" aria-label="Anterior">‹</button>
+                <div class="trilho" id="trilho-cartaz"></div>
+                <button class="seta dir" aria-label="Próximo">›</button>
+            </div>
+        </section>
+
+        <section id="categorias">
+            <div class="secao-topo">
+                <div>
+                    <span class="eyebrow">Encontre sua próxima história</span>
+                    <h2>Para cada versão de você</h2>
+                </div>
+            </div>
+
+            <div class="categorias">
+                <button class="cat" type="button" data-generos="53|28">
+                    <span class="cat-tag">Suspense &amp; Ação</span>
+                    <h3>Para perder o fôlego</h3>
+                    <p>Tensão do primeiro ao último minuto.</p>
+                    <span class="cat-contagem"></span>
+                </button>
+                <button class="cat" type="button" data-generos="18|10749">
+                    <span class="cat-tag">Drama &amp; Romance</span>
+                    <h3>Para sentir tudo</h3>
+                    <p>Histórias que continuam com você.</p>
+                    <span class="cat-contagem"></span>
+                </button>
+                <button class="cat" type="button" data-generos="878|9648">
+                    <span class="cat-tag">Além do mainstream</span>
+                    <h3>Para sair do óbvio</h3>
+                    <p>Um novo olhar a cada história.</p>
+                    <span class="cat-contagem"></span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="rodape-topo">
+            <span class="rodape-logo">CENA</span>
+            <span class="rodape-frase">Sua próxima boa história começa aqui.</span>
+            <div class="rodape-links">
+                <a href="#">Sobre a CENA</a>
+                <a href="#">Privacidade</a>
+                <a href="#">Contato</a>
+            </div>
+        </div>
+        <div class="rodape-base">
+            <span>© 2026 CENA. Feito para quem ama cinema.</span>
+            <span>Apague as luzes. Dê o play na curiosidade.</span>
+        </div>
+    </footer>
+    <script src="./src/js/filmes.js"></script>
+    <script src="./src/js/index.js"></script>
+    
+</body>
+</html>

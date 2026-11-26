@@ -1,0 +1,271 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body,
+html{
+  scroll-behavior: smooth;
+}
+
+:root {
+  --fonte-titulo: 'Bebas Neue', sans-serif;
+  --fonte-texto: 'Inter', sans-serif;
+
+  --cor-fundo: #090B0C;
+  --cor-superficie: #151919;
+  --cor-destaque: #D5FD71;
+  --cor-texto-suave: #A4AAA8;
+  --cor-texto: #F5F6F1;
+}
+
+header{
+    position: fixed;
+    z-index: 1111;
+    background-color: black;
+    width: 100%;
+    padding: 10px 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#logo{
+    color: #D5FD71;
+    font-family: var(--fonte-titulo);
+    font-size: 45px;
+    font-weight: lighter;
+    margin-right: 50px;
+}
+
+nav > a{
+    text-decoration: none;
+    color: white;
+    margin: 0px 30px;
+    font-family: var(--fonte-texto);
+}
+
+nav > a:hover{
+    color: #D5FD71;
+    transition: 0.3s;
+}
+
+.right > input{
+    width: 400px;
+    padding: 20px 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #232525;
+    outline: none;
+    color: #A4AAA8;
+}
+
+.right > input:focus{
+    background-color: #303131;
+    transition: 0.3s;
+}
+
+.right > input::placeholder{
+    color: #A4AAA8;
+}
+
+#login{
+    padding: 20px 30px;
+    background-color: #D5FD71;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-family: var(--fonte-texto);
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+@media screen and (max-width: 1280px) {
+    nav{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 750px) {
+    header{
+        padding: 5px 10px;
+    }
+
+    #logo{
+        font-size: 30px;
+        margin-right: 15px
+    }
+
+    .right > input{
+        width: 160px;
+        padding: 15px;
+    }
+
+    #login{
+        padding: 15px 15px;
+        margin-left: 10px;
+    }
+
+}
+
+#tela-login {
+    display: none;
+    background-color: black;
+    position: fixed;
+    top: 180px;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 1000;
+
+    width: 90%;
+    max-width: 360px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+#tela-login.aberta {
+  display: block;
+  border-radius: 12px;
+}
+
+#tela-login form {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 32px;
+    background-color: var(--cor-superficie);
+    border: 1px solid rgba(245, 246, 241, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    font-family: var(--fonte-texto);
+    height: 500px;
+}
+
+#tela-login h2 {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: 40px;
+  letter-spacing: 1px;
+  color: var(--cor-destaque);
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+#tela-login label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--cor-texto-suave);
+  margin-top: 8px;
+}
+
+#tela-login input {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+  border: 1px solid rgba(245, 246, 241, 0.1);
+  border-radius: 8px;
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#tela-login input::placeholder {
+  color: var(--cor-texto-suave);
+}
+
+#tela-login input:focus {
+  background-color: #1d2222;
+  border-color: var(--cor-destaque);
+}
+
+#tela-login .btn-entrar {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cor-fundo);
+  background-color: var(--cor-destaque);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: filter 0.2s ease, transform 0.1s ease;
+}
+
+#tela-login .btn-entrar:hover {
+  filter: brightness(1.08);
+}
+
+#tela-login .btn-entrar:active {
+  transform: scale(0.98);
+}
+
+#tela-login button:active {
+  transform: scale(0.98);
+}
+
+#tela-login p {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--cor-texto-suave);
+  text-align: center;
+}
+
+#tela-login a {
+  color: var(--cor-destaque);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+#tela-login a:hover {
+  text-decoration: underline;
+}
+
+#tela-login .btn-fechar {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--fonte-texto);
+  font-size: 16px;
+  color: var(--cor-texto-suave);
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+#tela-login .btn-fechar:hover {
+  color: var(--cor-texto);
+  background-color: rgba(245, 246, 241, 0.08);
+}
+
+#overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background-color: rgba(0, 0, 0, 0.5);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    display: none;
+}
+
+#overlay.aberta {
+    display: block;
+}
